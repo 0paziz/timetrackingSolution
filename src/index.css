@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+*{
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+:root {
+  /* Primary */
+  --orange-300-work: hsl(15, 100%, 70%);
+  --blue-300-play: hsl(241, 96%, 67%);
+  --pink-400-study: hsl(348, 100%, 68%);
+  --green-400-exercise: hsl(145, 58%, 55%);
+  --purple-700-social: hsl(264, 64%, 52%);
+  --yellow-300-self-care: hsl(43, 84%, 65%);
+
+  /* Neutral */
+  --navy-950: hsl(226, 43%, 10%);
+  --navy-900: hsl(235, 46%, 20%);
+  --purple-500: hsl(235, 45%, 61%);
+  --navy-200: hsl(236, 100%, 87%);
+}
+
+.bgNavy950{
+    background-color: var(--navy-950);
+}
+.bgnavy900{
+    background-color: var( --navy-900);
+}
+
+.bgpurple500{
+    background-color: var(--blue-300-play);
+}
+
+.bghover:hover{
+  background-color: var(--purple-500);
+}
+
